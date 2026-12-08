@@ -24,8 +24,6 @@ The goal is to transform financial and investment data into meaningful insights 
 
 ## Dashboard Preview
 
-## Dashboard Preview
-
 ![Wealth & Wallet Analytics Dashboard](DASHBOARD.png)
 
 The interactive Executive Asset Management and Growth Dashboard provides an overview of the platform's investment activities and financial performance.
